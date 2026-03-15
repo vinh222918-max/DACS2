@@ -1,0 +1,65 @@
+/* index.css */
+
+/* 1. KHAI BÁO BIẾN MÀU CHỦ ĐẠO TẠI ROOT */
+:root {
+    --primary: 221.2 83.2% 53.3%; /* Mã HSL của màu xanh */
+}
+
+.dark {
+    --primary: 217.2 91.2% 59.8%;
+}
+
+/* 2. CÁC CLASS SỬ DỤNG BIẾN PRIMARY (Thay thế hoàn toàn @apply) */
+
+.court-item-active {
+    border: 1px solid hsl(var(--primary));
+    background-color: hsl(var(--primary) / 0.05); /* Tương đương bg-primary/5 */
+    box-shadow: 0 0 0 1px hsl(var(--primary));   /* Tương đương ring-1 ring-primary */
+}
+
+.filter-input {
+    padding: 0.625rem 1rem;
+    background-color: #f8fafc;
+    border: none;
+    border-radius: 0.75rem;
+    outline: none;
+    transition: all 0.2s;
+    color: #334155;
+}
+
+.filter-input:focus {
+    
+    box-shadow: 0 0 0 2px hsl(var(--primary) / 0.5); 
+}
+
+.dark .filter-input {
+    background-color: #1e293b;
+    color: #e2e8f0;
+}
+
+.owner-nav-active {
+    background-color: hsl(var(--primary) / 0.1); 
+    color: hsl(var(--primary));                 
+    font-weight: 500;
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined' !important; /* Quan trọng nhất là !important */
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: 'liga';
+}
+/* THÊM DÒNG NÀY */
+.left-icon.material-symbols-outlined {
+  display: flex !important;
+  font-size: 20px !important;
+}

@@ -1,0 +1,104 @@
+/* MyBookings.css - Phiên bản CSS thuần (Không lỗi, bảo toàn hiệu ứng) */
+
+.bookings-container {
+    max-width: 64rem; /* max-w-5xl */
+    margin-left: auto;
+    margin-right: auto;
+    padding: 3rem 1rem; /* py-12 px-4 */
+}
+
+.booking-card {
+    background-color: #ffffff;
+    border-radius: 1.5rem; /* rounded-3xl */
+    padding: 1.5rem; /* p-6 */
+    margin-bottom: 1.5rem; /* mb-6 */
+    border: 1px solid #f1f5f9; /* slate-100 */
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* shadow-sm */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.booking-card:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); /* shadow-md */
+}
+
+:global(.dark) .booking-card {
+    background-color: #0f172a; /* slate-900 */
+    border-color: #1e293b; /* slate-800 */
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem; /* px-3 py-1 */
+    border-radius: 9999px; /* rounded-full */
+    font-size: 0.75rem; /* text-xs */
+    font-weight: 700; /* font-bold */
+    text-transform: uppercase;
+    letter-spacing: 0.05em; /* tracking-wider */
+}
+
+/* Các trạng thái màu sắc */
+.status-confirmed {
+    background-color: #ecfdf5; /* emerald-50 */
+    color: #059669; /* emerald-600 */
+}
+:global(.dark) .status-confirmed { background-color: rgba(6, 78, 59, 0.2); }
+
+.status-pending {
+    background-color: #fffbeb; /* amber-50 */
+    color: #d97706; /* amber-600 */
+}
+:global(.dark) .status-pending { background-color: rgba(120, 53, 15, 0.2); }
+
+.status-cancelled {
+    background-color: #fff1f2; /* rose-50 */
+    color: #e11d48; /* rose-600 */
+}
+:global(.dark) .status-cancelled { background-color: rgba(136, 19, 55, 0.2); }
+
+.status-completed {
+    background-color: #eff6ff; /* blue-50 */
+    color: #2563eb; /* blue-600 */
+}
+:global(.dark) .status-completed { background-color: rgba(30, 58, 138, 0.2); }
+
+/* Review Box Animation & Styles */
+@keyframes slide-in-top {
+    from { 
+        opacity: 0; 
+        transform: translateY(-0.5rem); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.review-box {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background-color: #f8fafc; /* slate-50 */
+    border-radius: 1rem; /* rounded-2xl */
+    border: 1px solid #f1f5f9; /* slate-100 */
+    /* Thay thế cho animate-in slide-in-from-top-2 duration-300 */
+    animation: slide-in-top 0.3s ease-out forwards; 
+}
+
+:global(.dark) .review-box {
+    background-color: rgba(30, 41, 59, 0.5); /* slate-800/50 */
+    border-color: #334155; /* slate-700 */
+}
+
+/* Star Rating Buttons */
+.star-rating-btn {
+    font-size: 1.5rem; /* text-2xl */
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    outline: none; /* focus:outline-none */
+}
+
+.star-rating-btn:hover {
+    transform: scale(1.25); /* hover:scale-125 */
+}

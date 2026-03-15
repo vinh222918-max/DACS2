@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap');
+
+/* Reset cơ bản để tránh tràn viền */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.reg-wrapper {
+  display: flex;
+  min-height: 100vh;
+  width: 100vw;
+  font-family: 'Lexend', sans-serif;
+  background-color: #f5f8f5;
+  overflow-x: hidden; /* Chống cuộn ngang */
+}
+
+/* CỘT TRÁI - BANNER */
+.reg-banner {
+  flex: 1.2;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 60px;
+}
+
+.reg-banner-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.reg-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(16, 34, 16, 0.8), transparent);
+  z-index: 1;
+}
+
+.reg-banner-text {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.reg-banner-h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+/* CỘT PHẢI - FORM (Nơi xảy ra lỗi của bạn) */
+.reg-form-section {
+  flex: 1;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  min-width: 450px; /* Đảm bảo cột form đủ rộng */
+}
+
+.reg-form-container {
+  width: 100%;
+  max-width: 480px; /* Giới hạn độ rộng form */
+}
+
+.reg-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.reg-brand-icon {
+  background: #0df20d;
+  color: #102210;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.reg-brand-name {
+  font-weight: 900;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+
+/* GRID HỆ THỐNG */
+.reg-actual-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.reg-grid-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Chia đôi Email và SĐT */
+  gap: 15px;
+}
+
+/* INPUT BOX */
+.reg-input-box {
+  width: 100%;
+}
+
+.reg-input-box label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #1e293b;
+}
+
+.reg-input-inner {
+  position: relative;
+  width: 100%;
+}
+
+.icon-input {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+  font-size: 20px;
+  pointer-events: none;
+}
+
+.reg-input-inner input {
+  width: 100%; /* Quan trọng: để input không vượt quá container */
+  padding: 12px 15px 12px 45px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  background: #f8fafc;
+  transition: all 0.2s;
+}
+
+.reg-input-inner input:focus {
+  outline: none;
+  border-color: #0df20d;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(13, 242, 13, 0.1);
+}
+
+/* BUTTON */
+.reg-btn-primary {
+  width: 100%;
+  padding: 15px;
+  background: #0df20d;
+  color: #102210;
+  border: none;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s;
+}
+
+.reg-btn-primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .reg-banner { flex: 0.8; }
+}
+
+@media (max-width: 768px) {
+  .reg-banner { display: none; } /* Ẩn ảnh trên mobile để chống vỡ */
+  .reg-form-section { min-width: 100%; padding: 20px; }
+  .reg-grid-inputs { grid-template-columns: 1fr; } /* Email/SĐT xếp chồng trên mobile */
+}
+.reg-wrapper {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  font-family: 'Lexend', sans-serif;
+  background-color: #f5f8f5;
+  
+  /* QUAN TRỌNG: Đẩy nội dung xuống để không bị Header đè */
+  padding-top: 80px; 
+  box-sizing: border-box;
+}

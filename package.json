@@ -1,0 +1,33 @@
+{
+  "name": "dacs2-sports-booking",
+  "version": "1.0.0",
+  "description": "Sports Facility Booking System - Full Stack Application",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd backend && npm install",
+    "build:frontend": "cd frontend && npm install && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "sports",
+    "booking",
+    "react",
+    "nodejs",
+    "express",
+    "sql-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@react-oauth/google": "^0.13.4",
+    "react-facebook-login": "^4.1.1"
+  }
+}

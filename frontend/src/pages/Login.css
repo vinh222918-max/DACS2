@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap');
+
+.login-container, .login-container * {
+  box-sizing: border-box;
+  font-family: 'Lexend', sans-serif;
+}
+
+.login-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f5f8f5;
+  color: #0f172a;
+}
+
+/* --- CỘT TRÁI --- */
+.login-banner {
+  display: none;
+  position: relative;
+  width: 50%;
+  overflow: hidden;
+  background-color: #102210;
+}
+
+.banner-image {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+
+.banner-overlay-green {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(13, 242, 13, 0.4);
+  mix-blend-mode: multiply;
+  z-index: 1;
+}
+
+.banner-overlay-dark {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to top, rgba(16, 34, 16, 0.9) 10%, transparent 80%);
+  z-index: 2;
+}
+
+.banner-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100%;
+  padding: 4rem;
+  color: white;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.brand-icon {
+  background-color: #0df20d;
+  color: #102210;
+  padding: 8px;
+  border-radius: 8px;
+  display: inline-flex;
+}
+
+.brand-icon span { font-weight: bold; }
+.brand-name { font-size: 28px; font-weight: 800; }
+
+.banner-title {
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1.2;
+  margin: 0 0 16px 0;
+}
+
+.banner-desc {
+  font-size: 16px;
+  color: #cbd5e1;
+  max-width: 400px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --- CỘT PHẢI --- */
+.login-form-section {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.form-box {
+  width: 100%;
+  max-width: 420px;
+}
+
+.mobile-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.icon-green { color: #0df20d; font-size: 36px !important; }
+.mobile-brand { font-size: 24px; font-weight: bold; }
+
+.form-titles { margin-bottom: 32px; text-align: center; }
+.main-title { font-size: 32px; font-weight: 900; margin: 0 0 8px 0; }
+.sub-title { font-size: 15px; color: #64748b; margin: 0; }
+
+.error-message {
+  background-color: #fef2f2;
+  border-left: 4px solid #ef4444;
+  color: #b91c1c;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* --- FORM INPUTS --- */
+.custom-form { display: flex; flex-direction: column; gap: 24px; }
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  margin-left: 4px;
+}
+
+.password-labels {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-pw {
+  font-size: 14px;
+  color: #0bc40b;
+  text-decoration: none;
+  font-weight: 600;
+}
+.forgot-pw:hover { text-decoration: underline; }
+
+/* INPUT VỚI ICON NẰM NGOÀI */
+.input-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.left-icon {
+  color: #94a3b8;
+  transition: color 0.2s;
+  pointer-events: none;
+  display: inline-flex !important;
+  align-items: center;
+  font-size: 22px !important;
+  flex-shrink: 0;
+}
+
+.input-with-icon:focus-within .left-icon { color: #0df20d; }
+
+/* WRAPPER CHỨA INPUT + NÚT TOGGLE */
+.input-wrapper {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 16px 48px 16px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s;
+  background-color: white;
+}
+
+.input-wrapper input:focus {
+  border-color: #0df20d;
+  box-shadow: 0 0 0 3px rgba(13, 242, 13, 0.15);
+}
+
+.toggle-pw-btn {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex !important;
+  align-items: center;
+  font-size: 22px !important;
+  flex-shrink: 0;
+}
+.toggle-pw-btn:hover { color: #0df20d; }
+
+.remember-row { margin-top: -8px; margin-left: 4px; }
+.checkbox-container {
+  display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+}
+.checkbox-container input {
+  width: 16px; height: 16px; accent-color: #0df20d; cursor: pointer;
+}
+.remember-text { font-size: 14px; color: #64748b; font-weight: 500; }
+
+.submit-btn {
+  width: 100%;
+  padding: 16px;
+  background-color: #0df20d;
+  color: #102210;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: 0.2s;
+  box-shadow: 0 4px 14px rgba(13, 242, 13, 0.25);
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #0bc40b;
+  transform: translateY(-1px);
+}
+.submit-btn:active:not(:disabled) { transform: scale(0.98); }
+.submit-btn:disabled { opacity: 0.7; cursor: not-allowed; }
+.arrow-icon { font-size: 18px !important; }
+
+.spinner {
+  width: 20px; height: 20px;
+  border: 3px solid rgba(16, 34, 16, 0.3);
+  border-top-color: #102210;
+  border-radius: 50%;
+  animation: rotate 1s linear infinite;
+}
+@keyframes rotate { to { transform: rotate(360deg); } }
+
+.divider {
+  display: flex; align-items: center; margin: 32px 0;
+}
+.divider::before, .divider::after {
+  content: ""; flex: 1; height: 1px; background-color: #e2e8f0;
+}
+.divider span { padding: 0 16px; font-size: 14px; color: #64748b; font-weight: 500; }
+
+.social-buttons {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 32px;
+}
+.social-btn {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 12px; background: white; border: 1px solid #e2e8f0;
+  border-radius: 12px; font-weight: 700; font-size: 14px;
+  cursor: pointer; transition: 0.2s;
+}
+.social-btn svg { width: 20px; height: 20px; }
+.social-btn:hover { background-color: #f8fafc; border-color: #cbd5e1; }
+
+.register-hint {
+  text-align: center; font-size: 14px; color: #64748b;
+}
+.register-hint a { color: #0df20d; font-weight: 700; text-decoration: none; margin-left: 4px; }
+.register-hint a:hover { text-decoration: underline; }
+
+@media (min-width: 1024px) {
+  .login-banner { display: block; }
+  .login-form-section { width: 50%; padding: 4rem; }
+  .mobile-header { display: none; }
+  .form-titles { text-align: left; }
+}

@@ -1,0 +1,166 @@
+/* CheckoutPage.css - Phiên bản CSS thuần (Không lỗi) */
+
+.checkout-container {
+    max-width: 48rem; /* max-w-3xl */
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2.5rem 1rem; /* py-10 px-4 */
+}
+
+.checkout-title {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 800; /* font-extrabold */
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.checkout-card {
+    background-color: #ffffff;
+    border-radius: 1rem; /* rounded-2xl */
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .checkout-card { padding: 2rem; }
+}
+
+:global(.dark) .checkout-card {
+    background-color: #0f172a; /* slate-900 */
+    border-color: #1e293b; /* slate-800 */
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #f8fafc; /* slate-50 */
+}
+
+.info-row:last-child {
+    border-bottom: 0;
+}
+
+:global(.dark) .info-row {
+    border-bottom-color: #1e293b;
+}
+
+.info-label {
+    color: #64748b; /* slate-500 */
+    font-weight: 500;
+}
+
+.info-value {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+:global(.dark) .info-value {
+    color: #f1f5f9; /* slate-100 */
+}
+
+/* Payment Method Styles */
+.payment-option {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    margin-bottom: 0.75rem;
+}
+
+.payment-option:hover {
+    background-color: rgba(239, 246, 255, 0.5); /* blue-50/50 */
+}
+
+:global(.dark) .payment-option {
+    border-color: #1e293b;
+}
+
+:global(.dark) .payment-option:hover {
+    background-color: rgba(30, 58, 138, 0.1); /* blue-900/10 */
+}
+
+.payment-option-active {
+    border-color: #2563eb; /* blue-600 */
+    background-color: #eff6ff;
+    box-shadow: 0 0 0 1px #2563eb; /* ring-1 */
+}
+
+:global(.dark) .payment-option-active {
+    background-color: rgba(30, 58, 138, 0.2);
+}
+
+.payment-radio {
+    width: 1.25rem;
+    height: 1.25rem;
+    accent-color: #2563eb;
+    margin-right: 1rem;
+}
+
+/* Button Group */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+@media (min-width: 768px) {
+    .button-group { flex-direction: row; }
+}
+
+.btn-payment {
+    flex: 1;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-payment:active {
+    transform: scale(0.98);
+}
+
+.btn-payment:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-primary-payment {
+    background-color: #2563eb;
+    color: white;
+    box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.2);
+}
+
+.btn-primary-payment:hover {
+    background-color: #1d4ed8;
+}
+
+:global(.dark) .btn-primary-payment {
+    box-shadow: none;
+}
+
+.btn-cancel-payment {
+    background-color: #f1f5f9; /* slate-100 */
+    color: #475569; /* slate-600 */
+}
+
+.btn-cancel-payment:hover {
+    background-color: #e2e8f0;
+}
+
+:global(.dark) .btn-cancel-payment {
+    background-color: #1e293b;
+    color: #cbd5e1;
+}
